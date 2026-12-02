@@ -1,0 +1,85 @@
+{
+  "case_id": "example-not-a-real-case",
+  "status": "partial",
+  "page_count": 1,
+  "sections": [
+    {
+      "title": "1. Experimental Results",
+      "level": 1,
+      "page": 1,
+      "bbox": [50.0, 94.1, 166.15, 104.28]
+    }
+  ],
+  "tables": [
+    {
+      "table_id": "p1_full_t1",
+      "page": 1,
+      "bbox": [50.0, 140.54, 326.16, 193.86],
+      "caption": "Table 1: Catalyst conversion rate (%) and selectivity (%) across temperatures.",
+      "n_rows": 4,
+      "n_cols": 6,
+      "header_rows": 1,
+      "columns": ["Catalyst", "Support", "400K Conv", "400K Sel", "450K Conv", "450K Sel"],
+      "records": [
+        {
+          "row": 0,
+          "values": {
+            "Catalyst": "Cat-A",
+            "Support": "Al2O3",
+            "400K Conv": "62.4",
+            "400K Sel": "81.2",
+            "450K Conv": "74.8",
+            "450K Sel": "79.5"
+          }
+        }
+      ],
+      "cells": [
+        {"row": 0, "col": 0, "rowspan": 1, "colspan": 1, "text": "Catalyst",
+         "bbox": [50.0, 140.54, 82.51, 148.86]},
+        {"row": 0, "col": 2, "rowspan": 1, "colspan": 1, "text": "400K Conv",
+         "bbox": [134.04, 140.54, 178.56, 148.86]},
+        {"row": 1, "col": 0, "rowspan": 1, "colspan": 1, "text": "Cat-A",
+         "bbox": [50.0, 155.54, 73.0, 163.86]},
+        {"row": 1, "col": 2, "rowspan": 1, "colspan": 1, "text": "62.4",
+         "bbox": [130.54, 155.54, 148.06, 163.86]}
+      ],
+      "continuation": {"continued_from": null, "continued_to": null},
+      "confidence": "medium"
+    }
+  ],
+  "formulas": [
+    {
+      "formula_id": "f1",
+      "page": 1,
+      "number": "(1)",
+      "text": "S(b_{i}, b_{j}) = alpha * dx + beta * dy (1)",
+      "bbox": [320.0, 143.54, 475.58, 151.86]
+    }
+  ],
+  "qa": [
+    {
+      "id": "Q1",
+      "question": "What conversion (%) does Catalyst Cat-A reach at 400 K?",
+      "answer": "62.4 %",
+      "evidence": {
+        "page": 1,
+        "snippet": "Cat-A Al2O3 62.4 81.2 74.8 79.5"
+      }
+    }
+  ],
+  "uncertainties": [
+    {
+      "item": "qa answers pending",
+      "reason": "example file: only Q1 is filled in to show the answer schema"
+    }
+  ],
+  "limitations": [
+    "example only: this is a trimmed run of the synthetic case_02_complex_table input, not a real case result",
+    "pdftotext/fitz text layer only; no embedded OCR engine."
+  ],
+  "change_log": [
+    "sections: reading order rebuilt from column gutter + full-width bands",
+    "tables: column-aware rows, merged-header colspan, continuation flag",
+    "formulas: sub/superscript markers recovered from bbox geometry"
+  ]
+}

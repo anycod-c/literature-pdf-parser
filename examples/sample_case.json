@@ -1,0 +1,7 @@
+{
+  "case_id": "demo-paper-001",
+  "input_pdf": "/input/paper.pdf",
+  "output_contract": {
+    "required_fields": ["case_id", "status", "sections", "tables", "uncertainties", "limitations"]
+  }
+}
